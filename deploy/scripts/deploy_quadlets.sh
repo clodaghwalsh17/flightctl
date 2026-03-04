@@ -9,7 +9,7 @@ source "${SCRIPT_DIR}"/shared.sh
 echo "Starting Deployment"
 
 # Render quadlet files
-bin/flightctl-standalone render quadlets --config deploy/podman/local-images.yaml
+bin/flightctl-standalone render quadlets --config deploy/podman/images.yaml
 
 echo "Ensuring secrets are available..."
 # Always ensure secrets exist before starting services
